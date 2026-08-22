@@ -1,0 +1,58 @@
+/* Video Grabber Styles */
+
+.video-grabber-popup {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.video-grabber-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.video-grabber-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.video-grabber-btn:active {
+  transform: translateY(0);
+}
+
+.video-grabber-btn svg {
+  flex-shrink: 0;
+}
+
+.video-grabber-btn span {
+  white-space: nowrap;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Highlight effect on video hover */
+video[data-video-grabber-added]:hover,
+[data-video-grabber-added][src]:hover {
+  outline: 3px solid #667eea !important;
+  outline-offset: 2px;
+}
